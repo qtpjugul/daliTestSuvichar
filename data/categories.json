@@ -1,1 +1,23 @@
 
+{
+  "categories": [
+    {
+      "id": "motivation",
+      "name_hi": "प्रेरणादायक",
+      "name_en": "Motivational",
+      "active": true
+    },
+    {
+      "id": "knowledge",
+      "name_hi": "ज्ञान",
+      "name_en": "Knowledge",
+      "active": true
+    },
+    {
+      "id": "life",
+      "name_hi": "जीवन",
+      "name_en": "Life",
+      "active": true
+    }
+  ]
+}
