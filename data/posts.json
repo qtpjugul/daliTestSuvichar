@@ -1,14 +1,16 @@
-
 {
   "posts": [
     {
       "id": "post_001",
-      "title": "जीवन में सफलता",
-      "description": "सफलता पाने के लिए मेहनत और धैर्य जरूरी है।",
+      "title_hi": "जीवन में सफलता",
+      "title_en": "Success in Life",
+      "description_hi": "सफलता पाने के लिए मेहनत, धैर्य और आत्मविश्वास जरूरी है।",
+      "description_en": "Hard work, patience and confidence are important for success.",
       "author_id": "author_001",
-      "category": "Motivation",
-      "image": "images/post_001.jpg",
-      "date": "2026-12-01"
+      "category_id": "motivation",
+      "image": "images/posts/success.jpg",
+      "date": "2026-12-01",
+      "active": true
     }
   ]
 }
