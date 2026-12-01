@@ -1,19 +1,24 @@
-
 {
   "quotes": [
     {
       "id": "quote_001",
-      "text_hindi": "उठो, जागो और तब तक मत रुको जब तक लक्ष्य प्राप्त न हो जाए।",
+      "text_hi": "उठो, जागो और तब तक मत रुको जब तक लक्ष्य प्राप्त न हो जाए।",
+      "text_en": "Arise, awake, and stop not until the goal is reached.",
       "author_id": "author_001",
-      "category": "प्रेरणादायक",
-      "date": "2026-12-01"
+      "category_id": "motivation",
+      "image": "images/quotes/quote_001.jpg",
+      "date": "2026-12-01",
+      "active": true
     },
     {
       "id": "quote_002",
-      "text_hindi": "शिक्षा सबसे अच्छी मित्र है।",
+      "text_hi": "शिक्षा सबसे अच्छी मित्र है।",
+      "text_en": "Education is the best friend.",
       "author_id": "author_002",
-      "category": "ज्ञान",
-      "date": "2026-12-01"
+      "category_id": "knowledge",
+      "image": "",
+      "date": "2026-12-01",
+      "active": true
     }
   ]
 }
