@@ -1,1 +1,14 @@
 
+{
+  "posts": [
+    {
+      "id": "post_001",
+      "title": "जीवन में सफलता",
+      "description": "सफलता पाने के लिए मेहनत और धैर्य जरूरी है।",
+      "author_id": "author_001",
+      "category": "Motivation",
+      "image": "images/post_001.jpg",
+      "date": "2026-12-01"
+    }
+  ]
+}
