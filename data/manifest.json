@@ -2,8 +2,21 @@
   "version": 1,
   "updated_at": "2026-12-01",
   "files": [
-    "authors.json",
-    "quotes.json",
-    "posts.json"
+    {
+      "name": "authors.json",
+      "sha256": "REPLACE_WITH_REAL_SHA256"
+    },
+    {
+      "name": "quotes.json",
+      "sha256": "REPLACE_WITH_REAL_SHA256"
+    },
+    {
+      "name": "posts.json",
+      "sha256": "REPLACE_WITH_REAL_SHA256"
+    },
+    {
+      "name": "categories.json",
+      "sha256": "REPLACE_WITH_REAL_SHA256"
+    }
   ]
 }
