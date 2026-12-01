@@ -1,0 +1,2 @@
+# daliTestSuvichar
+Test all data
