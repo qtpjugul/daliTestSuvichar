@@ -1,1 +1,16 @@
-
+{
+  "authors": [
+    {
+      "id": "author_001",
+      "name": "स्वामी विवेकानंद",
+      "image": "images/swami_vivekananda.png",
+      "description": "महान भारतीय आध्यात्मिक विचारक"
+    },
+    {
+      "id": "author_002",
+      "name": "आचार्य चाणक्य",
+      "image": "images/chanakya.png",
+      "description": "महान भारतीय विद्वान"
+    }
+  ]
+}
